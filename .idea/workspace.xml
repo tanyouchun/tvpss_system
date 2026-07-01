@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b987064d-e9ed-4be6-8598-77d27daff077" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/css/applicationResult.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/css/competitionDetails.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/css/createCompetition.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/css/editCompetition.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/css/myCompetition.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/css/status.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.classpath" beforeDir="false" afterPath="$PROJECT_DIR$/.classpath" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.project" beforeDir="false" afterPath="$PROJECT_DIR$/.project" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" afterPath="$PROJECT_DIR$/.settings/org.eclipse.jdt.core.prefs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/controller/PPDController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/controller/PPDController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/controller/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/controller/StudentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/application_result.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/application_result.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/application_status.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/application_status.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/application_successful.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/application_successful.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/available_competitions.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/available_competitions.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/check_status.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/check_status.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/competition_details.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/competition_details.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/create_competition.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/create_competition.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/crew_application.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/crew_application.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/edit_competition.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/edit_competition.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_create_competition.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_create_competition.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_edit_competition.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_edit_competition.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_statistics.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/jpnj_statistics.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/monitor_tvpss_resource.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/monitor_tvpss_resource.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/my_competitions.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/my_competitions.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/ppd_dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/ppd_dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/register.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/status_result.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/status_result.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/teacher_dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/teacher_dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/tvpss_submission_verification.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/tvpss_submission_verification.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/tvpss_validation.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/tvpss_validation.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/update_school_tvpss_information.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/update_school_tvpss_information.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/viewSchoolVideos.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/viewSchoolVideos.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/viewTVPSSContent.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/viewTVPSSContent.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/view_participants.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/view_participants.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/view_tvpss_crew_application.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/templates/view_tvpss_crew_application.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/AuthController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/AuthController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/ImageController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/ImageController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/JPNJController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/JPNJController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/PPDController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/PPDController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/RegisterController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/RegisterController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/StudentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/StudentController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/controller/TeacherController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/controller/TeacherController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/Authority.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/Authority.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/Collaboration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/Collaboration.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/Competition.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/Competition.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/CrewApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/CrewApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/District.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/District.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/InSchoolRecording.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/InSchoolRecording.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/OutSchoolRecording.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/OutSchoolRecording.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/Participant.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/Participant.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/School.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/School.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/TVPSSInformation.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/TVPSSInformation.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/entity/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/entity/User.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/CollaborationDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/CollaborationDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/CrewApplicationDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/CrewApplicationDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/InSchoolRecordingDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/InSchoolRecordingDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/JPNJDao.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/JPNJDao.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/OutSchoolRecordingDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/OutSchoolRecordingDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/PPDDao.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/PPDDao.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/SchoolDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/SchoolDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/TVPSSInformationDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/TVPSSInformationDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/TeacherDao.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/TeacherDao.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/repository/UserDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/repository/UserDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/service/CrewApplicationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/service/CrewApplicationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/service/JPNJService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/service/JPNJService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/service/PPDService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/service/PPDService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/service/SchoolService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/service/SchoolService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/example/service/TeacherService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/service/TeacherService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/config/HibernateConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/config/HibernateConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/config/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/config/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/m2e-wtp/web-resources/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/m2e-wtp/web-resources/META-INF/maven/com.example/tvpss_system/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system.war" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system.war" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/AuthController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/AuthController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/ImageController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/ImageController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/JPNJController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/JPNJController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/PPDController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/PPDController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/StudentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/StudentController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/TeacherController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/controller/TeacherController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/entity/Competition.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/entity/Competition.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/CompetitionDAO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/InSchoolRecordingDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/InSchoolRecordingDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/OutSchoolRecordingDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/OutSchoolRecordingDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/TVPSSInformationDAO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/repository/TVPSSInformationDAO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/service/PPDService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/com/example/service/PPDService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/config/HibernateConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/config/HibernateConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/config/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/classes/config/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/myFrontController-servlet.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/myFrontController-servlet.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/application_status.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/application_status.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/available_competitions.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/available_competitions.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/create_competition.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/create_competition.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/crew_application.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/crew_application.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/jpnj_dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/jpnj_dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/jpnj_statistics.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/jpnj_statistics.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/monitor_tvpss_resource.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/monitor_tvpss_resource.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/ppd_dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/ppd_dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/register.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/teacher_dashboard.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/teacher_dashboard.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/tvpss_submission_verification.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/tvpss_submission_verification.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/tvpss_validation.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/tvpss_validation.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/update_school_tvpss_information.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/update_school_tvpss_information.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/viewTVPSSContent.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/viewTVPSSContent.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/view_tvpss_crew_application.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/tvpss_system/WEB-INF/templates/view_tvpss_crew_application.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FkxyuNpB2Wg8gdht4Rveof4rkj" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.tvpss_system [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Smart Tomcat.TVPSS.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/python/tvpss_system&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean install" />
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="TVPSS" type="com.poratu.idea.plugins.tomcat">
+      <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
+      <predefined_log_file enabled="true" id="Tomcat Access Log" />
+      <predefined_log_file id="Tomcat Catalina Log" />
+      <predefined_log_file id="Tomcat Manager Log" />
+      <predefined_log_file id="Tomcat Host Manager Log" />
+      <option name="catalinaBase" value="C:\Users\acer\.SmartTomcat\tvpss_system\tvpss_system" />
+      <option name="contextPath" value="/tvpss_system" />
+      <option name="docBase" value="$PROJECT_DIR$/src/main/webapp" />
+      <option name="extraClassPath" value="" />
+      <option name="tomcatInfo">
+        <TomcatInfo>
+          <option name="name" value="Apache Tomcat/9.0.119" />
+          <option name="path" value="$USER_HOME$/Downloads/apache-tomcat-9.0.119-windows-x64/apache-tomcat-9.0.119" />
+          <option name="version" value="9.0.119.0" />
+        </TomcatInfo>
+      </option>
+      <option name="vmOptions" value="" />
+      <module name="tvpss_system" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b987064d-e9ed-4be6-8598-77d27daff077" name="Changes" comment="" />
+      <created>1782633127211</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782633127211</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
