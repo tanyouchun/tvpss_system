@@ -190,7 +190,7 @@ public class PPDController {
     @Autowired
     private OutSchoolRecordingDAO outSchoolRecordingDAO;
 	
-	@RequestMapping("/validateTVPSSInfo")
+	@GetMapping("/validateTVPSSInfo")
     public String validateTVPSSInfoPage(Model model) {
         // Fetch all TVPSS Information records
         List<TVPSSInformation> submissions = tvpssInformationDAO.findAll();
@@ -223,7 +223,7 @@ public class PPDController {
 	}
 	
 	
-	@RequestMapping("/monitorTVPSSResource")
+	@GetMapping("/monitorTVPSSResource1")
     public String monitorTVPSSResourcePage() {
         return "monitor_tvpss_resource";
     }

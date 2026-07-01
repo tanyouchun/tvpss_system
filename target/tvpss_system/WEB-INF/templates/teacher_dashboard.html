@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <title>TVPSS Smart Management System</title>
@@ -22,9 +22,9 @@
         }
 
         .navbar a {
-            color: #fff;
+            color: #fff;   
             text-decoration: none;
-            margin-right: 20px;
+            margin: 0 15px;
         }
 
         .navbar a:hover {
@@ -99,15 +99,15 @@
             text-decoration: underline;
         }
 
-        /* Footer */
-        .footer {
-            text-align: center;
-            padding: 10px;
-            background-color: #f4f4f4;
-            font-size: 14px;
-            color: #555;
-            margin-top: 20px;
-        }
+       /* Footer */
+		footer {
+		    text-align: center;
+		    padding: 10px;
+		    background-color: #f4f4f4;
+		    font-size: 14px;
+		    color: #555;
+		    margin-top: 20px;
+		}
     </style>
 </head>
 <body>
@@ -119,6 +119,7 @@
         <div class="right">
             <a href="dashboard">Home</a>
             <a href="availablecompetitions">Available Competitions</a>
+            <a href="mycompetitions">My Competitions</a>
             <a href="updateinformation">Update TVPSS Information</a>
             <a href="crewapplications">View TVPSS Crew Application</a>
             <a href="/tvpss_system/logout">Log Out</a>
@@ -140,19 +141,25 @@
         </div>
 
         <!-- Sidebar -->
-        <div class="sidebar">
-            <h3>Upcoming Competitions</h3>
-            <div class="competition">
-                <p><strong>Most Popular TVPSS Video in YouTube</strong></p>
-                <p>25/11/2024</p>
-                <p><a href="availablecompetitions">Details ></a></p>
-            </div>
-        </div>
-    </div>
+      <div class="sidebar">
+	    <h3>Upcoming Competitions</h3>
+	    <div th:if="${competitions != null && !competitions.isEmpty()}">
+	        <div th:each="competition : ${competitions}" class="competition">
+	            <p><strong th:text="${competition.name}">Competition Name</strong></p>
+	            <p th:text="${competition.description}">Competition Description</p>
+	             <p th:text="${competition.startDate}">Competition Date</p>
+	            <a th:href="@{'/teacher/competition/'+ ${competition.id}}" class="details-link">Details > </a>
+	        </div>
+	    </div>
+	    <div th:if="${competitions == null || competitions.isEmpty()}">
+	        <p>No upcoming competitions available.</p>
+	    </div>
+	</div>
+</div>
 
     <!-- Footer -->
-    <div class="footer">
+    <footer>
         © TVPSS, All Rights Reserved
-    </div>
+    </footer>
 </body>
 </html>

@@ -10,7 +10,7 @@ import org.springframework.web.servlet.ModelAndView;
 @RequestMapping("/auth")
 public class AuthController {
 
-    @RequestMapping("/login")
+    @GetMapping("/login")
     public String loginPage() {
         return "login";
     }

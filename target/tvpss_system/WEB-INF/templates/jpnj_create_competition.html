@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Create TVPSS Competition</title>
+    <link rel="stylesheet" th:href="@{/css/createCompetition.css}">
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        
+       .header {
+            background-color: #101820;
+            color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        .header a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+      <div class="header">
+        <span>TVPSS SMART MANAGEMENT SYSTEM</span>
+        <nav>
+            <a href="dashboard">Home</a>
+            <a href="createCompetition">Create Competition</a>
+            <a href="statistics">Statistics</a>
+            <a href="monitorTVPSSResource">Monitor School TVPSS Resources</a>
+            <a href="/tvpss_system/logout">Log Out</a>
+        </nav>
+    </div>
+
+  <div class="form-container">
+    <h1>Create TVPSS Competition</h1>
+    <form th:action="@{/jpnj/createCompetition}" method="post">
+      <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}">
+        <!-- Competition Name -->
+        <div class="form-group">
+            <label for="name">Competition Name</label>
+            <input type="text" id="name" name="name" placeholder="Competition Name" required>
+        </div>
+
+        <!-- Competition Description -->
+        <div class="form-group">
+            <label for="description">Competition Description</label>
+            <textarea id="description" name="description" placeholder="Description" required></textarea>
+        </div>
+
+        <!-- Start Date -->
+        <div class="form-group">
+            <label for="startDate">Start Date</label>
+            <input type="date" id="startDate" name="startDate" required>
+        </div>
+
+        <!-- End Date -->
+        <div class="form-group">
+            <label for="endDate">End Date</label>
+            <input type="date" id="endDate" name="endDate" required>
+        </div>
+
+        <!-- Location -->
+        <div class="form-group">
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location" placeholder="Location" required>
+        </div>
+        
+         <div class="form-group">
+		    <label for="district">District</label>
+		    <select id="district" name="district" required>
+		        <option value="">Select District</option>
+		        <option value="JOHOR_BAHRU">Johor Bahru</option>
+		        <option value="KULAI">Kulai</option>
+		        <option value="PONTIAN">Pontian</option>
+		        <option value="KOTA_TINGGI">Kota Tinggi</option>
+		        <option value="MERSING">Mersing</option>
+		        <option value="MUAR">Muar</option>
+		        <option value="BATU_PAHAT">Batu Pahat</option>
+		        <option value="SEGAMAT">Segamat</option>
+		        <option value="KLUANG">Kluang</option>
+		        <option value="TANGKAK">Tangkak</option>
+		    </select>
+		</div>
+
+        <!-- Status -->
+        <div class="form-group">
+            <label for="status">Status</label>
+            <select id="status" name="status" required>
+                <option value="Upcoming">Upcoming</option>
+                <option value="Ongoing">Ongoing</option>
+                <option value="Completed">Completed</option>
+            </select>
+        </div>
+
+        <!-- Total Participants -->
+        <div class="form-group">
+            <label for="totalParticipants">Total Participants</label>
+            <input type="number" id="totalParticipants" name="totalParticipants" placeholder="Total Participants" min="0" required>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn">SUBMIT</button>
+    </form>
+</div>
+
+
+    <!-- Footer -->
+    <footer>
+        © TVPSS, All Rights Reserved
+    </footer>
+</body>
+</html>

@@ -1,42 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <title>TVPSS Program Information</title>
+    <link rel="stylesheet" th:href="@{/css/competitionDetails.css}">
     <style>
-        /* General Styles */
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-
-        /* Navbar Styles */
-        .navbar {
-            background-color: #20232a;
-            color: #fff;
-            padding: 10px 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .navbar a {
-            color: #fff;
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 14px;
-        }
-
-        .navbar a:hover {
-            text-decoration: underline;
-        }
-
-        .navbar .logo {
-            font-weight: bold;
-            font-size: 18px;
-        }
 
         /* Page Header */
         h1 {
@@ -52,8 +20,11 @@
         }
 
         .info {
-            margin-bottom: 20px;
-            font-size: 16px;
+	        display: flex;
+	        align-items: center;
+	        gap: 5px;  /* Space between text and number */
+	        font-size: 16px;
+	        margin: 10px 0;  
         }
 
         /* Table Styles */
@@ -77,7 +48,75 @@
         td {
             background-color: #fff;
         }
+   		.filter-section {
+            margin: 20px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
 
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .filter-group label {
+            font-weight: bold;
+            min-width: 100px;
+        }
+
+        .filter-group select {
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            min-width: 200px;
+            background-color: #f8f9fa;
+        }
+        
+        .action-btn {
+        padding: 5px 10px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: 12px;
+        margin-right: 5px;
+        display: inline-block;
+	    }
+	    
+	    .participant-section {
+        margin: 30px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        max-width: 1200px;
+    	}
+	
+	    .edit {
+	        background-color: #2196F3;
+	        color: white;
+	    }
+	
+	    .delete {
+	        background-color: #f44336;
+	        color: white;
+	    }
+	
+	    .action-btn:hover {
+	        opacity: 0.8;
+	    }
+	    
+	    .stat-number {
+           font-size: 20px;
+        }
+
+        .stat-label {
+             font-weight: bold;
+        }
+        
+	    
         /* Footer Styles */
         footer {
             text-align: center;
@@ -97,52 +136,134 @@
             <a href="createCompetition">Create Competition</a>
             <a href="validateTVPSSInfo">Validate School TVPSS Information</a>
             <a href="monitorTVPSSResource">Monitor School TVPSS Resources</a>
-            <a href="#">Log Out</a>
+            <a href="/tvpss_system/logout">Log Out</a>
         </div>
     </div>
-
+		
     <!-- Main Content -->
     <div class="container">
-        <h1>INFORMATION OF TVPSS PROGRAM IN KULAI DISTRICT</h1>
+        <h1>INFORMATION OF TVPSS PROGRAM IN <span class="district-name">KULAI </span>DISTRICT</h1>
         
-        <div class="info">
-            <strong>NUMBER OF SCHOOLS:</strong> 9
+        
+        
+        <div class="info">          
+        	<div class="stat-label"><strong>Number of Schools: </strong></div>
+        	<div class="stat-number" th:text="${kulaiSchools}"></div>
         </div>
 
         <div class="info">
             <strong>UPCOMING ACTIVITIES / COMPETITION:</strong>
         </div>
-
-        <!-- Table -->
-        <table>
-            <thead>
-                <tr>
-                    <th>Date</th>
-                    <th>Event Name</th>
-                    <th>Description</th>
-                    <th>Total Participants</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>24/11/2024</td>
-                    <td>Seminar Photoshooting</td>
-                    <td>Masa: 10:00am - 5:30pm<br>Tempat: UTM, Skudai</td>
-                    <td>30/100</td>
-                </tr>
-                <tr>
-                    <td>30/11/2024</td>
-                    <td>Webinar Film</td>
-                    <td>Masa: 10:00am - 5:30pm</td>
-                    <td>70/100</td>
-                </tr>
-            </tbody>
-        </table>
+		<!-- Filter Section -->
+        <div class="filter-section">
+            <div class="filter-group">
+                <label for="districtFilter">District:</label>
+                <select id="districtFilter" onchange="filterCompetitions()">
+                    <option value="">All Districts</option>
+                    <option th:each="district : ${districts}"
+                            th:value="${district.name()}"
+                            th:text="${district.displayName}">
+                    </option>
+                </select>
+            </div>
+        </div>
+		
+        <!-- Competition Tables -->
+        <div class="competition-tables">
+            <!-- Upcoming Competitions -->
+            <div class="section">
+                <h2>Upcoming Competitions</h2>
+                <table class="competition-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Description</th>
+                            <th>Start Date</th>
+                            <th>End Date</th>
+                            <th>Location</th>
+                            <th>District</th>
+                            <th>Status</th>
+                            <th>Total Participants</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                      <tbody>
+                        <tr th:each="competition : ${competitions}" 
+                            th:data-district="${competition.district.name()}"
+                            class="competition-row">
+                            <td th:text="${competition.name}"></td>
+                            <td th:text="${competition.description}"></td>
+                            <td th:text="${#temporals.format(competition.startDate, 'dd-MM-yyyy')}"></td>
+                            <td th:text="${#temporals.format(competition.endDate, 'dd-MM-yyyy')}"></td>
+                            <td th:text="${competition.location}"></td>
+                            <td th:text="${competition.district.displayName}"></td>
+                            <td>
+                              <span class="status-badge status-ongoing">Ongoing</span>
+                            </td>
+                            <td th:text="${competition.totalParticipants}"></td>
+                            <td>
+                                <a th:href="@{/ppd/editCompetition/{id}(id=${competition.id})}" 
+                                   class="action-btn edit">Edit</a>
+                                <a th:href="@{/ppd/deleteCompetition/{id}(id=${competition.id})}" 
+                                   class="action-btn delete"
+                                   onclick="return confirm('Are you sure you want to delete this competition?')">
+                                    Delete
+                                </a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="participant-section">
+			    <h2>Competition Participants</h2>
+	
+			    <div class="table-responsive">
+			        <table class="table">
+			            <thead>
+			                <tr>
+			                    <th>Competition Name</th>
+			                    <th>School Name</th>
+			                    <th>Join Date</th>
+			                    <th>Status</th>
+			                </tr>
+			            </thead>
+			            <tbody>
+			             <tr th:each="participant : ${participants}" 
+			                    th:data-competition="${participant.competition.id}">
+			                    <td th:text="${participant.competition.name}">Competition Name</td>
+			                    <td th:text="${participant.user.username}">Teacher Name</td>
+			                    <td th:text="${#temporals.format(participant.joinDate, 'dd-MM-yyyy HH:mm')}">Join Date</td>
+			                    <td th:text="${participant.competition.status}">Status</td>
+			                </tr>
+			            </tbody>
+			        </table>
+			        </div>
+			 </div>
+         </div>
     </div>
-
+</div>
     <!-- Footer -->
     <footer>
         © TVPSS, All Rights Reserved
     </footer>
+    
+     <script>
+        function filterCompetitions() {
+            const districtFilter = document.getElementById('districtFilter').value;
+            const rows = document.getElementsByClassName('competition-row');
+
+            Array.from(rows).forEach(row => {
+                const rowDistrict = row.getAttribute('data-district');
+                if (!districtFilter || rowDistrict === districtFilter) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        
+		}
+        // Initialize filter on page load
+        document.addEventListener('DOMContentLoaded', filterCompetitions);
+    </script>
 </body>
 </html>

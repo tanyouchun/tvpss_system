@@ -1,59 +1,17 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org">
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <title>Join Competitions</title>
+    <link rel="stylesheet" th:href="@{/css/myCompetition.css}">
     <style>
-    	/* General body styling */
-		body {
-		    font-family: Arial, sans-serif;
-		    margin: 0;
-		    padding: 0;
-		    background-color: #f4f4f4;
-		}
-		
-		/* Navigation bar */
-		.navbar {
-		    background-color: #000;
-		    color: #fff;
-		    padding: 10px 20px;
-		    display: flex;
-		    align-items: center;
-		    justify-content: space-between;
-		}
-		
-		.navbar a {
-		    color: #fff;
-		    text-decoration: none;
-		    margin-right: 20px;
-		}
-		
-		.navbar a:hover {
-		    text-decoration: underline;
-		}
-		
-		.navbar .right {
-		    display: flex;
-		}
-		
-		/* Footer */
-		.footer {
-		    text-align: center;
-		    padding: 10px;
-		    background-color: #f4f4f4;
-		    font-size: 14px;
-		    color: #555;
-		    margin-top: 20px;
-		}
-		
-		 .competition-grid {
+        .competition-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
             gap: 20px;
-            margin-top: 20px;
-            width: 50%;
-            max-width: 500px;
-            margin: 0 auto;
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto 0;
             padding: 20px;
         }
 

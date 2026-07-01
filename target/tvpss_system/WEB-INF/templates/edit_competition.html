@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Program</title>
+    <link rel="stylesheet" th:href="@{/css/editCompetition.css}">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">TVPSS SMART MANAGEMENT SYSTEM</div>
+        <div>
+            <a th:href="@{/ppd/dashboard}">Home</a>
+            <a th:href="@{/ppd/createCompetition}">Create Competition</a>
+            <a th:href="@{/ppd/validateTVPSSInfo}">Validate School TVPSS Information</a>
+            <a th:href="@{/ppd/monitorTVPSSResource}">Monitor School TVPSS Resources</a>
+            <a href="/tvpss_system/logout">Log Out</a>
+        </div>
+    </div>
+
+ <div class="form-container">
+        <h1>Edit Program</h1>
+        <form th:action="@{/ppd/updateCompetition/{id}(id=${competition.id})}" method="post">
+            <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}" />
+            
+            <div class="form-group">
+                <label for="name">Program Name</label>
+                <input type="text" id="name" name="name" th:value="${competition.name}" required>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Program Description</label>
+                <textarea id="description" name="description" required th:text="${competition.description}"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="startDate">Start Date</label>
+                <input type="date" id="startDate" name="startDate" 
+                       th:value="${#temporals.format(competition.startDate, 'yyyy-MM-dd')}" required>
+            </div>
+            
+              <div class="form-group">
+                <label for="endDate">Start Date</label>
+                <input type="date" id="endDate" name="endDate" 
+                       th:value="${#temporals.format(competition.endDate, 'yyyy-MM-dd')}" required>
+            </div>
+            
+  			<div class="form-group">
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location" th:value="${competition.location}" required>
+            </div>
+            
+			 <div class="form-group">
+            <label for="district">District</label>
+            <select id="district" name="district" required>
+                <option value="">Select District</option>
+                <option th:each="districtOption : ${T(com.example.entity.District).values()}"
+                        th:value="${districtOption}"
+                        th:text="${districtOption.displayName}"
+                        th:selected="${competition.district == districtOption}">
+                </option>
+            </select>
+        </div>
+					
+            <div class="form-group">
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="Upcoming" th:selected="${competition.status == 'Upcoming'}">Upcoming</option>
+                    <option value="Ongoing" th:selected="${competition.status == 'Ongoing'}">Ongoing</option>
+                    <option value="Completed" th:selected="${competition.status == 'Completed'}">Completed</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="totalParticipants">Total Participants</label>
+                <input type="number" id="totalParticipants" name="totalParticipants" 
+                       th:value="${competition.totalParticipants}" min="0" required>
+            </div>
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn">Update Competition</button>
+    </form>
+</div>
+
+
+    <!-- Footer -->
+    <footer>
+        © TVPSS, All Rights Reserved
+    </footer>
+</body>
+</html>

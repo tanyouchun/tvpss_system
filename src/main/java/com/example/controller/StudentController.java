@@ -10,6 +10,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -24,14 +25,14 @@ public class StudentController {
     @Autowired
     private SchoolService schoolService; // Inject the school service
 
-    @RequestMapping("/viewTVPSSContent")
+    @GetMapping("/viewTVPSSContent")
     public String viewTVPSSContentPage(Model model) {
         List<School> schools = schoolService.getAllSchools();
         model.addAttribute("schools", schools); // Add schools to the model
         return "viewTVPSSContent"; // Return the view page
     }
     
-    @RequestMapping("/viewSchoolContent")
+    @GetMapping("/viewSchoolContent")
     public String viewSchoolContent(@RequestParam("id") Long schoolId, Model model) {
         School school = schoolService.findSchoolById(schoolId);
         if (school != null) {
@@ -44,7 +45,7 @@ public class StudentController {
     }
 
  // New method to show video list
-    @RequestMapping("/viewSchoolVideos")
+    @GetMapping("/viewSchoolVideos")
     public String viewSchoolVideos(@RequestParam("id") Long schoolId, Model model) {
         School school = schoolService.findSchoolById(schoolId);
         if (school != null) {
@@ -56,7 +57,7 @@ public class StudentController {
         return "viewSchoolVideos"; // Return a new view page for videos
     }
 
-    @RequestMapping("/applycrew")
+    @GetMapping("/applycrew")
     public String applyCrewPage() {
         return "crew_application";
     }
@@ -83,7 +84,7 @@ public class StudentController {
         return "application_successful"; // Return to the same page
     }
     
-    @RequestMapping("/checkStatus")
+    @GetMapping("/checkStatus")
     public String checkStatusPage() {
         return "check_status"; // Return the check status page
     }
